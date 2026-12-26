@@ -1,0 +1,16 @@
+Binaries/
+Build/*
+!Build/Mac/
+Build/Mac/*
+!Build/Mac/Resources/
+DerivedDataCache/
+Intermediate/
+Packaged/
+Saved/
+*.xcworkspace/
+*.xcodeproj/
+.DS_Store
+__pycache__/
+Art/export/
+Art/polyhaven/
+/.publish/
